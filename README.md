@@ -1,45 +1,78 @@
-# FirstProject
-<p>It is about solving all the programs and costs of programming materials
-and combining them into one program 
-so that it has several sections and each section has several others.</p>
+
+<h1 align="center">المشروع الأول – المشروع البرمجي الموحّد</h1>
+
+<p align="center">
+  مشروع برمجي باستخدام لغة C++ يهدف إلى تجميع وتنظيم التكاليف والبرامج النظرية والعملية في تطبيق واحد.
+</p>
+
 <hr>
-<h1>Explain the unified project in detail</h1>
-<h2>The first thing that is turned on opens a window 
-It includes the name of the department, a task, and options:</h2>
-<h3>1-theoretical aspect </h3>
-<h3>2-the practical side </h3>
-<h3>3-exit</h3>
 
-<h2>When choosing the theoretical side 
-If the user selects one number from the previous window,
-which theoretical side opens another window with options</h2>
-<h3>‎1-Sequence control Structure</h3>
-<h3>‎2-Branching (selection) control Structure</h3>
-<h3>‎3-Repetition control Structure</h3>
-<h3>‎4-Exit</h3>
+<h2>📌 نبذة عن المشروع</h2>
+
+<p dir="rtl" align="right">
+يهدف هذا المشروع إلى تجميع وتنظيم جميع التكاليف والتمارين والمشاريع البرمجية في برنامج موحّد تم تطويره باستخدام لغة C++.
+يعتمد البرنامج على نظام قوائم تفاعلية (Menu-Driven Interface)، يتيح للمستخدم التنقل بين الأقسام المختلفة والوصول بسهولة إلى البرامج والتكاليف المطلوبة وتشغيلها.
+</p>
+
+<h2>⚙️ هيكل المشروع</h2>
+
+<h3>1. القائمة الرئيسية (Main Menu)</h3>
+
+<p dir="rtl" align="right">
+عند تشغيل البرنامج، تظهر القائمة الرئيسية، وتتضمن أسماء الطلاب والقسم والمجموعة، بالإضافة إلى الخيارات التالية:
+</p>
+
+<ul>
+  <li>الجانب النظري (Theoretical Section)</li>
+  <li>الجانب العملي (Practical Section)</li>
+  <li>الخروج (Exit)</li>
+</ul>
+
+<h3>2. الجانب النظري (Theoretical Section)</h3>
+
+<p dir="rtl" align="right">
+يحتوي هذا القسم على التكاليف والبرامج المتعلقة بالتراكيب الأساسية للتحكم في سير تنفيذ البرامج، وينقسم إلى الأقسام التالية:
+</p>
+
+<ol>
+  <li>Sequence Control Structure</li>
+  <li>Branching (Selection) Control Structure</li>
+  <li>Repetition Control Structure</li>
+  <li>Exit</li>
+</ol>
+
+<h3>3. الجانب العملي (Practical Section)</h3>
+
+<p dir="rtl" align="right">
+يحتوي هذا القسم على التطبيقات والتكاليف العملية والمشاريع البرمجية، وينقسم إلى:
+</p>
+
+<ol>
+  <li>Assignments – الواجبات والتكاليف العملية.</li>
+  <li>Final Projects – المشاريع النهائية.</li>
+  <li>Exit – الخروج.</li>
+</ol>
+
+<h2>🎯 أهداف المشروع</h2>
+
+<ul dir="rtl">
+  <li>تجميع وتنظيم التكاليف والبرامج البرمجية في تطبيق واحد.</li>
+  <li>الربط بين المفاهيم النظرية والتطبيق العملي.</li>
+  <li>توفير واجهة تفاعلية سهلة الاستخدام.</li>
+  <li>تسهيل الوصول إلى البرامج والتكاليف وتشغيلها.</li>
+  <li>تطوير المهارات البرمجية باستخدام لغة C++.</li>
+</ul>
+
+<h2>🛠️ التقنيات المستخدمة</h2>
+
+<ul>
+  <li><strong>لغة البرمجة:</strong> C++</li>
+  <li><strong>نوع التطبيق:</strong> تطبيق سطر أوامر (Console Application)</li>
+  <li><strong>واجهة الاستخدام:</strong> نظام القوائم التفاعلية (Menu-Driven Interface)</li>
+</ul>
+
 <hr>
-<hr>
-<p align="right">
-شرح المشروع بشكل مفصل <br> 
-اول مايتم تشغيلة يفتح نافذة <br> 
-فيها اسم الطلاب والقسم و المجموعه وفيها الخيارات<br>
-1-الجانب النظري<br> 
-2-الجانب العملي<br>
-3-خروج<br> 
 
-عند اختيار الجانب النظري<br> 
-بعدين اذا اختار المستخدم رقم واحد من النافذة السابقة اي الجانب النظري يفتح نافذة اخري فيها خيارات<br>
-‎1-Sequence control Structure <br>
-‎2-Branching (selection) control Structure <br>
-‎3-Repetition control Structure <br>
-‎4-Exit <br>
-يتم ترتيب كل التكاليف كبرامج حسب الخيارات السابقة<br> 
-
-عند اختيار الجانب العملي بعدين اذا اختار المستخدم رقم من النافذه السابقه اي الجانب العملي يفتح نافذة اخري فيها خيارات<br> 
-‎1-Assignments<br>
-‎2-Final projects<br>
-‎3-Exit<br>
-
-
-
+<p align="center">
+  <strong>تم تطوير هذا المشروع كجزء من متطلبات المقرر الدراسي.</strong>
 </p>
